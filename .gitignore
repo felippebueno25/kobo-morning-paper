@@ -1,10 +1,13 @@
 config.json
 .env
+curate.ps1
 curate.sh
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
 kobo-articles/
+morning-paper-data/
+dry-test/
 *.epub
 cover.jpg

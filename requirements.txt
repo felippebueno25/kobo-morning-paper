@@ -1,12 +1,13 @@
 trafilatura>=1.12
 ebooklib>=0.18
+feedparser>=6.0
+deep-translator>=1.11.4
+google-genai>=3.2.0
 requests>=2.31
 Pillow>=10.1
 lxml>=5
-# Optional: the face filter for lead images (set lead_image_avoid_faces to false to skip it)
+# Optional: face filter for cover/front-page lead images (set lead_image_avoid_faces to false to skip)
 opencv-python-headless>=4.8
 numpy>=1.26
-# Optional: TikTok collection reading in the interest model
-yt-dlp
 # Tests
 pytest>=8
